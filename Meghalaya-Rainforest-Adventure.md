@@ -5,12 +5,14 @@ The Ladakh Mountain region is one of India’s most extraordinary travel destina
 1. Crossing High-Altitude Passes
 
 Ladakh is home to some of the highest motorable passes in the world:
+ 
+* Khardung La
 
-Khardung La
+* chang La
 
-Chang La
+* Tanglang La
 
-Tanglang La
+
 
 Each pass gives panoramic views of snow-clad mountains stretching endlessly across the horizon.
 
