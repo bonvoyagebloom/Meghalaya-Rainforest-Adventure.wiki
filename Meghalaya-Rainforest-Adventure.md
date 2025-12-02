@@ -35,7 +35,7 @@ The local Ladakhi culture is warm, simple, and deeply connected to the mountains
 
 4. Adventure Activities in Ladakh Mountain Region
 
-* For thrill-seekers, Ladakh is paradise:
+For thrill-seekers, Ladakh is paradise:
 
 * Trekking (Markha Valley, Stok Kangri Base, Chadar Trek)
 
