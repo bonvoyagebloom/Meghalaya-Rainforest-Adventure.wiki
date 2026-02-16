@@ -1,1 +1,1 @@
-Welcome to the Meghalaya-Rainforest-Adventure wiki!
+Welcome to the official BonVoyageBloom Wiki — your complete travel resource for discovering the most beautiful places in India, travel tips, destination guides, and unforgettable adventures.
